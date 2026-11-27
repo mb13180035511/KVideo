@@ -1,9 +1,9 @@
-[![Upstream Sync](https://github.com/sky06walker/KVideo/actions/workflows/Github_Upstream_Sync.yml/badge.svg)](https://github.com/sky06walker/KVideo/actions/workflows/Github_Upstream_Sync.yml)
+[![Upstream Sync](https://mb13180035511.github.io)](https://mb13180035511.github.io)
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/KuekHaoYang/KVideo)
+[![Ask DeepWiki](https://mb13180035511.github.io)](https://mb13180035511.github.io)
 
 # Buy Me A Coffee
-[![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=kuekhaoyang&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/kuekhaoyang)
+[![Buy Me A Coffee](https://mb13180035511.github.io)](https://mb13180035511.github.io)
 
 # 视频聚合平台 (KVideo)
 
@@ -11,12 +11,12 @@
 
 > 一个基于 Next.js 16 构建的现代化视频聚合播放平台。采用独特的 "Liquid Glass" 设计语言，提供流畅的视觉体验和强大的视频搜索功能。
 
-**在线体验：[https://kvideo.pages.dev/](https://kvideo.pages.dev/)**
+**在线体验：[https://mb13180035511.github.io](https://mb13180035511.github.io)**
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.1-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2-blue?style=for-the-badge&logo=react)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.1-black?style=for-the-badge&logo=next.js)](https://mb13180035511.github.io)
+[![React](https://img.shields.io/badge/React-19.2-blue?style=for-the-badge&logo=react)](https://mb13180035511.github.io)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://mb13180035511.github.io)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://mb13180035511.github.io)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 ## 项目简介
@@ -37,7 +37,7 @@
 
 ### 智能视频播放
 
-- **HLS 流媒体支持**：基于 [hls.js](https://github.com/video-dev/hls.js/) 原生支持 HLS (.m3u8) 格式，提供流畅的视频播放体验
+- **HLS 流媒体支持**：基于 [hls.js](https://mb13180035511.github.io) 原生支持 HLS (.m3u8) 格式，提供流畅的视频播放体验
 - **播放控制**：完整的播放控制功能，包括进度条、音量控制、播放速度调节、全屏模式等
 - **自动跳过片头/片尾**：可设置自动跳过片头和片尾的秒数
 - **自动连播**：支持自动播放下一集
@@ -132,7 +132,7 @@
 
 ### 弹幕 (Danmaku)
 
-- **弹幕聚合**：接入自建弹幕聚合 API（兼容 [danmu_api](https://github.com/huangxd-/danmu_api) 格式），自动匹配当前播放内容
+- **弹幕聚合**：接入自建弹幕聚合 API（兼容 [danmu_api](https://mb13180035511.github.io) 格式），自动匹配当前播放内容
 - **Canvas 渲染**：基于 Canvas 的高性能弹幕渲染，支持数百条弹幕同时滚动，不影响播放交互
 - **滚动/顶部/底部弹幕**：支持三种弹幕类型，自动分配轨道防止重叠
 - **自定义显示**：可调节弹幕透明度（10%-100%）和字号（14/18/20/24/28px）
@@ -376,10 +376,10 @@ NEXT_PUBLIC_SITE_DESCRIPTION=专属视频聚合播放平台
 
 ```bash
 # JSON 格式
-SUBSCRIPTION_SOURCES='[{"name":"每日更新源","url":"https://example.com/api.json"},{"name":"备用源","url":"https://backup.com/api.json"}]'
+SUBSCRIPTION_SOURCES='[{"name":"每日更新源","url":"https://mb13180035511.github.io"},{"name":"备用源","url":"https://mb13180035511.github.io"}]'
 
 # 简单 URL 格式
-SUBSCRIPTION_SOURCES='https://example.com/api.json,https://backup.com/api.json'
+SUBSCRIPTION_SOURCES='https://mb13180035511.github.io,https://mb13180035511.github.io'
 ```
 
 **Docker 部署：**
@@ -430,14 +430,14 @@ docker run -d -p 3000:3000 \
 |--------|------|--------|
 | `NEXT_PUBLIC_DANMAKU_API_URL` | 弹幕聚合 API 地址 | - |
 
-需要自建或使用兼容 [danmu_api](https://github.com/huangxd-/danmu_api) 格式的弹幕聚合服务。
+需要自建或使用兼容 [danmu_api](https://mb13180035511.github.io) 格式的弹幕聚合服务。
 
 **示例：**
 
 ```bash
 # Docker
 docker run -d -p 3000:3000 \
-  -e NEXT_PUBLIC_DANMAKU_API_URL="https://your-danmu-api.example.com" \
+  -e NEXT_PUBLIC_DANMAKU_API_URL="https://mb13180035511.github.io" \
   --name kvideo kuekhaoyang/kvideo:latest
 ```
 
@@ -460,10 +460,10 @@ docker run -d -p 3000:3000 \
 
 ```bash
 # JSON 格式
-IPTV_SOURCES='[{"name":"央视","url":"https://example.com/cctv.m3u"},{"name":"地方台","url":"https://example.com/local.m3u"}]'
+IPTV_SOURCES='[{"name":"央视","url":"https://mb13180035511.github.io"},{"name":"地方台","url":"https://mb13180035511.github.io"}]'
 
 # 简单 URL 格式
-IPTV_SOURCES='https://example.com/cctv.m3u,https://example.com/local.m3u'
+IPTV_SOURCES='https://mb13180035511.github.io,https://mb13180035511.github.io'
 ```
 
 ## 合并同名源配置
@@ -512,7 +512,7 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 |------|------|------|------|
 | `id` | string | 否 | 唯一标识符，自动生成或自定义 |
 | `name` | string | 是 | 显示名称 |
-| `baseUrl` | string | 是 | API 地址 (例如: `https://example.com/api.php/provide/vod`) |
+| `baseUrl` | string | 是 | API 地址 (例如: `https://mb13180035511.github.io`) |
 | `searchPath` | string | 否 | 搜索路径，默认 `/provide/vod` |
 | `detailPath` | string | 否 | 详情路径，默认 `/provide/vod` |
 | `group` | string | 否 | 分组，可选值: `"normal"` (默认) 或 `"premium"` |
@@ -527,14 +527,14 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
   {
     "id": "my_source_1",
     "name": "我的精选源",
-    "baseUrl": "https://api.example.com/vod",
+    "baseUrl": "https://mb13180035511.github.io",
     "group": "normal",
     "priority": 1
   },
   {
     "id": "premium_source_1",
     "name": "特殊资源",
-    "baseUrl": "https://api.premium-source.com/vod",
+    "baseUrl": "https://mb13180035511.github.io",
     "group": "premium",
     "enabled": true
   }
@@ -551,14 +551,14 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 
 - **视频源 (Source)**：
   - 指向单个 CMS/App API 接口
-  - 例如：`https://api.example.com/vod`
+  - 例如：`https://mb13180035511.github.io`
   - 这种链接**不能**直接作为"订阅"添加
   - 只能在"自定义源管理"中作为单个源添加
 
 - **订阅源 (Subscription)**：
   - 指向一个 **JSON 文件**（如上面的示例）的 URL
   - 这个 JSON 文件里包含了一个或多个视频源的列表
-  - 例如：`https://mysite.com/kvideo-sources.json`
+  - 例如：`https://mb13180035511.github.io`
   - 这是一个**配置文件**的链接，不是视频 API 的链接
   - 只有这种返回 JSON 列表的链接才能在"订阅管理"中添加
 
@@ -591,14 +591,14 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 
 | 技术 | 版本 | 用途 |
 |------|------|------|
-| **[Next.js](https://nextjs.org/)** | 16.1.6 | React 框架，使用 App Router |
-| **[React](https://react.dev/)** | 19.2.4 | UI 组件库 |
-| **[TypeScript](https://www.typescriptlang.org/)** | 5.x | 类型安全的 JavaScript |
-| **[Tailwind CSS](https://tailwindcss.com/)** | 4.x | 实用优先的 CSS 框架 |
-| **[Zustand](https://github.com/pmndrs/zustand)** | 5.x | 轻量级状态管理 |
-| **[hls.js](https://github.com/video-dev/hls.js/)** | 1.x | HLS 流媒体播放引擎 |
-| **[Lucide React](https://lucide.dev/)** | 0.x | 图标库 |
-| **[@dnd-kit](https://dndkit.com/)** | 6.x | 拖拽交互（标签排序等） |
+| **[Next.js](https://mb13180035511.github.io)** | 16.1.6 | React 框架，使用 App Router |
+| **[React](https://mb13180035511.github.io)** | 19.2.4 | UI 组件库 |
+| **[TypeScript](https://mb13180035511.github.io)** | 5.x | 类型安全的 JavaScript |
+| **[Tailwind CSS](https://mb13180035511.github.io)** | 4.x | 实用优先的 CSS 框架 |
+| **[Zustand](https://mb13180035511.github.io)** | 5.x | 轻量级状态管理 |
+| **[hls.js](https://mb13180035511.github.io)** | 1.x | HLS 流媒体播放引擎 |
+| **[Lucide React](https://mb13180035511.github.io)** | 0.x | 图标库 |
+| **[@dnd-kit](https://mb13180035511.github.io)** | 6.x | 拖拽交互（标签排序等） |
 
 ### 开发工具
 
@@ -624,7 +624,7 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 
 #### 选项 1：Vercel 一键部署（推荐）
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/KuekHaoYang/KVideo)
+[![Deploy with Vercel](https://mb13180035511.github.io)](https://mb13180035511.github.io)
 
 1. 点击上方按钮
 2. 连接你的 GitHub 账号
@@ -638,7 +638,7 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 1. **Fork 本仓库**：首先将项目 Fork 到你的 GitHub 账户。
 
 2. **创建项目**：
-   - 点击访问 [**Cloudflare Pages - Connect Git**](https://dash.cloudflare.com/?to=/:account/pages/new/provider/github)。
+   - 点击访问 [**Cloudflare Pages - Connect Git**](https://mb13180035511.github.io)。
    - 如果未连接 GitHub，请点击 **Connect GitHub**；若已连接，直接选择你刚刚 Fork 的 `KVideo` 项目并点击 **Begin setup**。
 
 3. **配置构建参数**：
@@ -654,7 +654,7 @@ docker run -e PORT=8080 -p 8080:8080 --name kvideo kuekhaoyang/kvideo:latest
 5. **如果部署失败**：
    > 如果看到 `Unknown internal error occurred` 错误，这通常是 Cloudflare 的临时服务端问题。请在 **Deployments** 列表中找到最新部署，点击 `...` 菜单选择 **Retry deployment** 重试即可。
    >
-   > 如果首次部署仍有问题，可尝试在 **[项目设置页面](https://dash.cloudflare.com/?to=/:account/pages/view/kvideo/settings/production)** 底部的 **Compatibility flags** 中手动添加 `nodejs_compat`，然后重新部署。
+   > 如果首次部署仍有问题，可尝试在 **[项目设置页面](https://mb13180035511.github.io)** 底部的 **Compatibility flags** 中手动添加 `nodejs_compat`，然后重新部署。
 
 #### 选项 3：Docker 部署
 
@@ -675,7 +675,7 @@ docker run -d -p 3000:3000 --name kvideo kuekhaoyang/kvideo:latest
 **自己构建镜像：**
 
 ```bash
-git clone https://github.com/KuekHaoYang/KVideo.git
+git clone https://mb13180035511.github.io
 cd KVideo
 docker build -t kvideo .
 docker run -d -p 3000:3000 --name kvideo kvideo
@@ -695,9 +695,9 @@ docker run -d -p 3000:3000 \
   -e PREMIUM_PASSWORD="premium456" \
   -e ACCOUNTS="user1:用户一:admin,user2:用户二:viewer:iptv_access" \
   -e NEXT_PUBLIC_SITE_NAME="我的视频" \
-  -e NEXT_PUBLIC_DANMAKU_API_URL="https://danmaku.example.com" \
-  -e SUBSCRIPTION_SOURCES='[{"name":"默认源","url":"https://example.com/sources.json"}]' \
-  -e IPTV_SOURCES='[{"name":"央视","url":"https://example.com/cctv.m3u"}]' \
+  -e NEXT_PUBLIC_DANMAKU_API_URL="https://mb13180035511.github.io" \
+  -e SUBSCRIPTION_SOURCES='[{"name":"默认源","url":"https://mb13180035511.github.io"}]' \
+  -e IPTV_SOURCES='[{"name":"央视","url":"https://mb13180035511.github.io"}]' \
   -e MERGE_SOURCES=true \
   --name kvideo kuekhaoyang/kvideo:latest
 ```
@@ -706,7 +706,7 @@ docker run -d -p 3000:3000 \
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/KuekHaoYang/KVideo.git
+git clone https://mb13180035511.github.io
 cd KVideo
 
 # 2. 安装依赖
@@ -727,14 +727,14 @@ npm start
 
 **前置要求：**
 
-- [Android Studio](https://developer.android.com/studio)（推荐）或 Android SDK Command-line Tools
+- [Android Studio](https://mb13180035511.github.io)（推荐）或 Android SDK Command-line Tools
 - JDK 17+
 
 **步骤：**
 
 1. **修改目标 URL**：编辑 `android-tv/app/src/main/java/com/kvideo/tv/MainActivity.kt`，将 `KVIDEO_URL` 改为你的部署地址：
    ```kotlin
-   private const val KVIDEO_URL = "https://your-kvideo-instance.com"
+   private const val KVIDEO_URL = "https://mb13180035511.github.io"
    ```
 
 2. **使用 Android Studio 构建（推荐）**：
@@ -777,7 +777,7 @@ npm start
 
 3. **修改目标 URL**：编辑 `ContentView.swift`，将 `kvideoURL` 改为你的部署地址：
    ```swift
-   let kvideoURL = "https://your-kvideo-instance.com"
+   let kvideoURL = "https://mb13180035511.github.io"
    ```
 
 4. **设置部署目标**：将 Deployment Target 设置为 **tvOS 16.0** 或更高
@@ -875,7 +875,7 @@ KVideo v4.5.0+ 已增加多级回退机制，会依次尝试 HLS.js、原生 HLS
 **想要参与开发？请查看 [贡献指南](CONTRIBUTING.md) 了解详细的开发规范和流程。**
 
 快速开始：
-1. **报告 Bug**：[提交 Issue](https://github.com/KuekHaoYang/KVideo/issues)
+1. **报告 Bug**：[提交 Issue](https://mb13180035511.github.io)
 2. **功能建议**：在 Issues 中提出你的想法
 3. **代码贡献**：Fork → Branch → PR
 4. **文档改进**：直接提交 PR
@@ -888,32 +888,32 @@ KVideo v4.5.0+ 已增加多级回退机制，会依次尝试 HLS.js、原生 HLS
 
 感谢以下开源项目：
 
-- [Next.js](https://nextjs.org/) - React 框架
-- [Tailwind CSS](https://tailwindcss.com/) - CSS 框架
-- [Zustand](https://github.com/pmndrs/zustand) - 状态管理
-- [React](https://react.dev/) - UI 库
-- [hls.js](https://github.com/video-dev/hls.js/) - HLS 播放引擎
-- [Lucide](https://lucide.dev/) - 图标库
-- [dnd-kit](https://dndkit.com/) - 拖拽交互
+- [Next.js](https://mb13180035511.github.io) - React 框架
+- [Tailwind CSS](https://mb13180035511.github.io) - CSS 框架
+- [Zustand](https://mb13180035511.github.io) - 状态管理
+- [React](https://mb13180035511.github.io) - UI 库
+- [hls.js](https://mb13180035511.github.io) - HLS 播放引擎
+- [Lucide](https://mb13180035511.github.io) - 图标库
+- [dnd-kit](https://mb13180035511.github.io) - 拖拽交互
 
 ## 联系方式
 
-- **作者**：[KuekHaoYang](https://github.com/KuekHaoYang)
-- **项目主页**：[https://github.com/KuekHaoYang/KVideo](https://github.com/KuekHaoYang/KVideo)
-- **问题反馈**：[GitHub Issues](https://github.com/KuekHaoYang/KVideo/issues)
+- **作者**：[KuekHaoYang](https://mb13180035511.github.io)
+- **项目主页**：[https://mb13180035511.github.io](https://mb13180035511.github.io)
+- **问题反馈**：[GitHub Issues](https://mb13180035511.github.io)
 
 ---
 
 <div align="center">
-  Made with ❤️ by <a href="https://github.com/KuekHaoYang">KuekHaoYang</a>
+  Made with ❤️ by <a href="https://mb13180035511.github.io">KuekHaoYang</a>
   <br>
   如果这个项目对你有帮助，请考虑给一个 ⭐️
 </div>
 
 # Buy Me A Coffee
 # Buy Me A Coffee
-[![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=kuekhaoyang&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/kuekhaoyang)
+[![Buy Me A Coffee](https://mb13180035511.github.io)](https://mb13180035511.github.io)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=KuekHaoYang/KVideo&type=date&legend=top-left)](https://www.star-history.com/#KuekHaoYang/KVideo&type=date&legend=top-left)
+[![Star History Chart](https://mb13180035511.github.io)](https://mb13180035511.github.io)
